@@ -1,0 +1,3 @@
+- name: ansible-roles
+  hosts: local
+  connection: local
